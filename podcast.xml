@@ -88,6 +88,16 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>Le butin de la pie du mardi 8 décembre</title>
+      <description>Le butin de la pie du mardi 8 décembre : deux brèves d'actu vraies et sourcées, racontées par Firmin et Margot avec un témoin inventé. Les sources : https://lebattoir.ch/#radio . Voix artificielles ; une personne écoute chaque butin en entier avant diffusion.</description>
+      <enclosure url="https://lebattoir.ch/radio-2026-12-08.mp3" length="2271017" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://lebattoir.ch/radio-2026-12-08.mp3</guid>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 +0100</pubDate>
+      <itunes:duration>3:09</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Le butin de la pie du mardi 1er décembre</title>
       <description>Le butin de la pie du mardi 1er décembre : deux brèves d'actu vraies et sourcées, racontées par Firmin et Margot avec un témoin inventé. Les sources : https://lebattoir.ch/#radio . Voix artificielles ; une personne écoute chaque butin en entier avant diffusion.</description>
       <enclosure url="https://lebattoir.ch/radio-2026-12-01.mp3" length="2313022" type="audio/mpeg"/>
