@@ -4567,7 +4567,7 @@
   "c": "officiel",
   "o": "Commune",
   "h": "",
-  "lieu": "Salle du Conseil communal",
+  "lieu": "",
   "url": ""
  },
  {
@@ -4848,6 +4848,17 @@
  {
   "d": "2026-12-13",
   "fin": "2026-12-13",
+  "t": "Concert de Noël de la Chorale des Coteaux de l'Orbe",
+  "v": "Orbe",
+  "c": "musique",
+  "o": "Chorale des Coteaux de l'Orbe",
+  "h": "17h",
+  "lieu": "Temple d'Orbe, Rue du Château 5/7, 1350 Orbe",
+  "url": ""
+ },
+ {
+  "d": "2026-12-13",
+  "fin": "2026-12-13",
   "t": "Loto du FC Arnex",
   "v": "Arnex-sur-Orbe",
   "c": "fete",
@@ -4958,7 +4969,7 @@
  {
   "d": "2026-12-16",
   "fin": "2026-12-16",
-  "t": "Calendrir de l'Avent des Urbigènes",
+  "t": "Calendrier de l'Avent des Urbigènes",
   "v": "Orbe",
   "c": "fete",
   "o": "Association du Marché de Noël",
