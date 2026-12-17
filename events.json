@@ -4099,17 +4099,6 @@
  },
  {
   "d": "2026-11-26",
-  "fin": "2026-12-12",
-  "t": "Atelier de sculpture « Créez votre propre moule culinaire »",
-  "v": "Orbe",
-  "c": "culture",
-  "o": "Société au nom collectif TamariKon",
-  "h": "",
-  "lieu": "Espace Ateliers, Les Petites Marchés, Grand-Rue 41, 1350 Orbe,",
-  "url": "https://tamarikon.ch/ateliers-thematiques/"
- },
- {
-  "d": "2026-11-26",
   "fin": "2026-11-26",
   "t": "Conseil général",
   "v": "Valeyres-sous-Rances",
@@ -4505,17 +4494,6 @@
   "url": "https://croy.ch/agenda/"
  },
  {
-  "d": "2026-12-08",
-  "fin": "2026-12-15",
-  "t": "Lieu d'accueil parents-enfants (0 à 5 ans)",
-  "v": "Orbe",
-  "c": "fete",
-  "o": "Association ARC-Echange",
-  "h": "9h à 11h",
-  "lieu": "Rue Davall 5, 1350 Orbe",
-  "url": "https://www.arc-echange.ch"
- },
- {
   "d": "2026-12-09",
   "fin": "2026-12-09",
   "t": "Collation de fin d'année",
@@ -4617,17 +4595,6 @@
  {
   "d": "2026-12-11",
   "fin": "2026-12-11",
-  "t": "Calendrier de l'Avent des Urbigènes",
-  "v": "Orbe",
-  "c": "fete",
-  "o": "Association du Marché de Noël d'Orbe",
-  "h": "de 14h à 16h",
-  "lieu": "Place du Marché, 1350 Orbe",
-  "url": "https://wwworbe.ch"
- },
- {
-  "d": "2026-12-11",
-  "fin": "2026-12-11",
   "t": "Culte de Noël des enfants",
   "v": "Bretonnières",
   "c": "fete",
@@ -4635,17 +4602,6 @@
   "h": "19h",
   "lieu": "Église",
   "url": "https://bretonnieres.ch/"
- },
- {
-  "d": "2026-12-11",
-  "fin": "2026-12-12",
-  "t": "La Fin",
-  "v": "Orbe",
-  "c": "culture",
-  "o": "Théâtre de la Tournelle",
-  "h": "20h",
-  "lieu": "Rue de la Tournelle 2, 1350 Orbe",
-  "url": "https://tournelle.ch/spectacle/la-fin/"
  },
  {
   "d": "2026-12-11",
@@ -4683,28 +4639,6 @@
  {
   "d": "2026-12-12",
   "fin": "2026-12-12",
-  "t": "Calendrier de l'Avent des Urbigènes",
-  "v": "Orbe",
-  "c": "fete",
-  "o": "Association du marché de Noël",
-  "h": "de 8h à 16h",
-  "lieu": "Place du Marché, 1350 Orbe",
-  "url": "https://www.orbe.ch"
- },
- {
-  "d": "2026-12-12",
-  "fin": "2026-12-12",
-  "t": "Contes de Noël",
-  "v": "Vallorbe",
-  "c": "culture",
-  "o": "Bibliothèque de Vallorbe",
-  "h": "",
-  "lieu": "Bibliothèque de Vallorbe",
-  "url": ""
- },
- {
-  "d": "2026-12-12",
-  "fin": "2026-12-12",
   "t": "Daniel Dos Santos « Mauvais Psy » (humour)",
   "v": "Orbe",
   "c": "culture",
@@ -4712,17 +4646,6 @@
   "h": "21h · entrée libre, sortie au chapeau · réservation : infomaniak.events",
   "lieu": "Hessel Espace Culturel, rue Davall 3",
   "url": "https://infomaniak.events/fr-ch/shop/lalchimie-du-rire-ZZFAGFXQRZ/event/1668732/"
- },
- {
-  "d": "2026-12-12",
-  "fin": "2026-12-12",
-  "t": "Distribution des sapins de Noël",
-  "v": "Orny",
-  "c": "fete",
-  "o": "",
-  "h": "",
-  "lieu": "",
-  "url": ""
  },
  {
   "d": "2026-12-12",
@@ -4771,28 +4694,6 @@
  {
   "d": "2026-12-12",
   "fin": "2026-12-12",
-  "t": "Le Père Noël au Temple 2026",
-  "v": "Chavornay",
-  "c": "fete",
-  "o": "",
-  "h": "",
-  "lieu": "Temple de Chavornay",
-  "url": ""
- },
- {
-  "d": "2026-12-12",
-  "fin": "2026-12-12",
-  "t": "Repas des Aînés",
-  "v": "Chavornay",
-  "c": "loto",
-  "o": "Commune",
-  "h": "",
-  "lieu": "Foyer de la Salle Polyvalente",
-  "url": ""
- },
- {
-  "d": "2026-12-12",
-  "fin": "2026-12-12",
   "t": "Noël villageois",
   "v": "La Praz",
   "c": "fete",
@@ -4804,12 +4705,12 @@
  {
   "d": "2026-12-12",
   "fin": "2026-12-12",
-  "t": "Schafer Jonathan",
-  "v": "Vallorbe",
-  "c": "fete",
-  "o": "Club de pétanque de Vallorbe",
+  "t": "Repas des Aînés",
+  "v": "Chavornay",
+  "c": "loto",
+  "o": "Commune",
   "h": "",
-  "lieu": "Grand-Rue",
+  "lieu": "",
   "url": ""
  },
  {
@@ -4822,28 +4723,6 @@
   "h": "10h",
   "lieu": "Place de la Grande salle",
   "url": "https://www.arnex-sur-orbe.ch/agenda-des-manifestations-2026-fr774.html"
- },
- {
-  "d": "2026-12-12",
-  "fin": "2026-12-12",
-  "t": "Vous reprendrez bien un peu de Brouet",
-  "v": "Orbe",
-  "c": "culture",
-  "o": "Association Intemplo Orbe et Région",
-  "h": "18h à 22h",
-  "lieu": "Casino d'Orbe, Rue des Terreaux 9, 1350 Orbe",
-  "url": "https://monbillet.ch/events/in-templo-26-vous-reprendrez-bien-un-peu-de-brouet"
- },
- {
-  "d": "2026-12-13",
-  "fin": "2026-12-13",
-  "t": "Calendrier de l'Avent des Urbigènes",
-  "v": "Orbe",
-  "c": "fete",
-  "o": "Association du Marché de Noël d'Orbe",
-  "h": "De 14h à 16h",
-  "lieu": "Place du Marché, 1350 Orbe",
-  "url": "https://www.orbe.ch"
  },
  {
   "d": "2026-12-13",
@@ -4870,17 +4749,6 @@
  {
   "d": "2026-12-14",
   "fin": "2026-12-14",
-  "t": "Conseil général",
-  "v": "Orny",
-  "c": "fete",
-  "o": "",
-  "h": "",
-  "lieu": "Salle communale",
-  "url": ""
- },
- {
-  "d": "2026-12-14",
-  "fin": "2026-12-14",
   "t": "Poste mobile de gendarmerie",
   "v": "Vaulion",
   "c": "officiel",
@@ -4899,17 +4767,6 @@
   "h": "19h",
   "lieu": "La Place",
   "url": "https://montcherand.ch/data/files/montcherand/informations/fentresdelavent2026-sapins-misedebois.pdf"
- },
- {
-  "d": "2026-12-15",
-  "fin": "2026-12-15",
-  "t": "Cercle de lecture",
-  "v": "Orbe",
-  "c": "culture",
-  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
-  "h": "De 18h à 19h",
-  "lieu": "Bibliothèque d'Orbe, Rue de la Tournelle 2, 1350 Orbe",
-  "url": "https://biblio.orbe.ch/actualites2/1198-programme-culturel-du-second-semestre-2026"
  },
  {
   "d": "2026-12-15",
@@ -4958,39 +4815,6 @@
  {
   "d": "2026-12-16",
   "fin": "2026-12-16",
-  "t": "Atelier biscômes et gourmandises EJED 2026",
-  "v": "Chavornay",
-  "c": "culture",
-  "o": "EJED",
-  "h": "",
-  "lieu": "Foyer du Verneret",
-  "url": ""
- },
- {
-  "d": "2026-12-16",
-  "fin": "2026-12-16",
-  "t": "Calendrier de l'Avent des Urbigènes",
-  "v": "Orbe",
-  "c": "fete",
-  "o": "Association du Marché de Noël",
-  "h": "de 16h à 19h",
-  "lieu": "Place du Marché, 1350 Orbe",
-  "url": "https://www.orbe.ch"
- },
- {
-  "d": "2026-12-16",
-  "fin": "2026-12-16",
-  "t": "Chalet de l'Avent EJED 2026",
-  "v": "Chavornay",
-  "c": "fete",
-  "o": "EJED",
-  "h": "",
-  "lieu": "",
-  "url": ""
- },
- {
-  "d": "2026-12-16",
-  "fin": "2026-12-16",
   "t": "Noël des Aînés de la Paroisse Vaulion-Romainmôtier",
   "v": "Vaulion",
   "c": "fete",
@@ -5029,19 +4853,19 @@
   "c": "fete",
   "o": "Jeunesse de Chavornay",
   "h": "",
-  "lieu": "",
+  "lieu": "Grande salle",
   "url": "https://www.fvjc.ch/agenda/#balanne80-1108"
  },
  {
   "d": "2026-12-18",
-  "fin": "2026-12-18",
-  "t": "Bal de la Jeunesse",
-  "v": "Chavornay",
-  "c": "fete",
-  "o": "Jeunesse de Chavornay",
-  "h": "",
-  "lieu": "Grande salle",
-  "url": ""
+  "fin": "2026-12-19",
+  "t": "Brigitte Rosset, « Merci ! pour le couteau à poisson… » (humour, dès 12 ans)",
+  "v": "Baulmes",
+  "c": "culture",
+  "o": "Théâtre du Chêne",
+  "h": "ve 20h · sa 20h",
+  "lieu": "Théâtre du Chêne, rue de l'Hôtel de Ville 9, 1446 Baulmes",
+  "url": "https://monbillet.ch/events/theatre-du-chene-26-27-brigitte-rosset-merci-pour-le-couteau-a-poisson"
  },
  {
   "d": "2026-12-18",
@@ -5077,17 +4901,6 @@
   "url": "https://biblio.orbe.ch/actualites2/1198-programme-culturel-du-second-semestre-2026"
  },
  {
-  "d": "2026-12-18",
-  "fin": "2026-12-19",
-  "t": "Spectacle Brigitte Rosset",
-  "v": "Baulmes",
-  "c": "culture",
-  "o": "Compagnie des Rochettes",
-  "h": "",
-  "lieu": "Hôtel de Ville",
-  "url": "https://www.baulmes.ch/fr/28/manifestations"
- },
- {
   "d": "2026-12-19",
   "fin": "2026-12-19",
   "t": "Bal de Noël",
@@ -5095,7 +4908,7 @@
   "c": "fete",
   "o": "Jeunesse de Chavornay",
   "h": "",
-  "lieu": "",
+  "lieu": "Grande salle",
   "url": "https://www.fvjc.ch/agenda/#baldenol-1098"
  },
  {
@@ -5110,6 +4923,17 @@
   "url": "https://www.orbe.ch"
  },
  {
+  "d": "2026-12-19",
+  "fin": "2026-12-19",
+  "t": "Repair Café",
+  "v": "Orbe",
+  "c": "fete",
+  "o": "Commune d'Orbe",
+  "h": "De 9h à 12h",
+  "lieu": "Fondation Armée du Salut Suisse, rue Sainte-Claire 5, 1350 Orbe",
+  "url": ""
+ },
+ {
   "d": "2026-12-20",
   "fin": "2026-12-20",
   "t": "Calendrier de l'Avent des Urbigènes",
@@ -5119,6 +4943,17 @@
   "h": "de 10h à 15h",
   "lieu": "Place du Marché , 1350 Orbe",
   "url": "https://www.orbe.ch"
+ },
+ {
+  "d": "2026-12-20",
+  "fin": "2026-12-20",
+  "t": "Diurne de Noël des commerçants : commerces ouverts, Père Noël, concours, animation musicale",
+  "v": "Orbe",
+  "c": "marche",
+  "o": "ARTICOM",
+  "h": "10h-15h",
+  "lieu": "Commerces d'Orbe",
+  "url": ""
  },
  {
   "d": "2026-12-21",
@@ -5662,6 +5497,17 @@
  {
   "d": "2027-02-28",
   "fin": "2027-02-28",
+  "t": "Election complémentaire à la Municipalité",
+  "v": "Orny",
+  "c": "officiel",
+  "o": "",
+  "h": "",
+  "lieu": "",
+  "url": ""
+ },
+ {
+  "d": "2027-02-28",
+  "fin": "2027-02-28",
   "t": "Elections cantonales et votation fédérale",
   "v": "Chavornay",
   "c": "officiel",
@@ -6098,6 +5944,28 @@
   "h": "De 9h00 à 17h00",
   "lieu": "Forêt de Chassagne, près d'Orbe",
   "url": "https://point-nature.ch/ateliers.html"
+ },
+ {
+  "d": "2027-06-11",
+  "fin": "2027-06-11",
+  "t": "Tour de jeunesse",
+  "v": "Arnex-sur-Orbe",
+  "c": "sport",
+  "o": "Jeunesse de Arnex-sur-Orbe",
+  "h": "",
+  "lieu": "1321 Arnex-sur-Orbe",
+  "url": "https://www.fvjc.ch/agenda/#tourdejeunesse-1251"
+ },
+ {
+  "d": "2027-06-12",
+  "fin": "2027-06-12",
+  "t": "Tour de jeunesse",
+  "v": "Arnex-sur-Orbe",
+  "c": "sport",
+  "o": "Jeunesse de Arnex-sur-Orbe",
+  "h": "",
+  "lieu": "1321 Arnex-sur-Orbe",
+  "url": "https://www.fvjc.ch/agenda/#tourdejeunesse-1253"
  },
  {
   "d": "2027-06-15",
