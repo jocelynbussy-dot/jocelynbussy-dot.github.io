@@ -108,6 +108,16 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
+      <title>Le butin de la pie du mardi 22 décembre</title>
+      <description>Le butin de la pie du mardi 22 décembre : deux brèves d'actu vraies et sourcées, racontées par Firmin et Margot avec un témoin inventé. Les sources : https://lebattoir.ch/#radio . Voix artificielles ; une personne écoute chaque butin en entier avant diffusion.</description>
+      <enclosure url="https://lebattoir.ch/radio-2026-12-22.mp3" length="2417407" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://lebattoir.ch/radio-2026-12-22.mp3</guid>
+      <pubDate>Tue, 22 Dec 2026 18:00:00 +0100</pubDate>
+      <itunes:duration>3:21</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Le butin de la pie du mardi 15 décembre</title>
       <description>Le butin de la pie du mardi 15 décembre : deux brèves d'actu vraies et sourcées, racontées par Firmin et Margot avec un témoin inventé. Les sources : https://lebattoir.ch/#radio . Voix artificielles ; une personne écoute chaque butin en entier avant diffusion.</description>
       <enclosure url="https://lebattoir.ch/radio-2026-12-15.mp3" length="2158168" type="audio/mpeg"/>
