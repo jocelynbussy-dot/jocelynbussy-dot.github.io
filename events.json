@@ -4187,17 +4187,6 @@
  },
  {
   "d": "2026-12-01",
-  "fin": "2026-12-23",
-  "t": "Chalet de l'Avent USL 2026",
-  "v": "Chavornay",
-  "c": "fete",
-  "o": "Les Sociétés locales de Chavornay",
-  "h": "",
-  "lieu": "Place provisoire du Marché",
-  "url": ""
- },
- {
-  "d": "2026-12-01",
   "fin": "2026-12-01",
   "t": "Conseil général",
   "v": "Premier",
@@ -4802,17 +4791,6 @@
   "url": "https://ependesvd.ch/event"
  },
  {
-  "d": "2026-12-15",
-  "fin": "2026-12-17",
-  "t": "Travaux sur bord de chaussée",
-  "v": "Orny",
-  "c": "fete",
-  "o": "",
-  "h": "",
-  "lieu": "",
-  "url": ""
- },
- {
   "d": "2026-12-16",
   "fin": "2026-12-16",
   "t": "Noël des Aînés de la Paroisse Vaulion-Romainmôtier",
@@ -4822,17 +4800,6 @@
   "h": "",
   "lieu": "Grande salle Vaulion",
   "url": "https://vaulion.ch/agenda"
- },
- {
-  "d": "2026-12-17",
-  "fin": "2026-12-17",
-  "t": "Calendrier de l'Avent des Urbigènes",
-  "v": "Orbe",
-  "c": "fete",
-  "o": "Association du Marché de Noël d'Orbe",
-  "h": "dès 18h",
-  "lieu": "Place du Marché, 1350 Orbe",
-  "url": "https://www.orbe.ch"
  },
  {
   "d": "2026-12-17",
@@ -4853,7 +4820,7 @@
   "c": "fete",
   "o": "Jeunesse de Chavornay",
   "h": "",
-  "lieu": "Grande salle",
+  "lieu": "",
   "url": "https://www.fvjc.ch/agenda/#balanne80-1108"
  },
  {
@@ -4870,17 +4837,6 @@
  {
   "d": "2026-12-18",
   "fin": "2026-12-18",
-  "t": "Calendrier de l'Avent des Urbigènes",
-  "v": "Orbe",
-  "c": "fete",
-  "o": "Association du Marché de Noël",
-  "h": "de 10h à 16h",
-  "lieu": "Place du Marché , 1350 Orbe",
-  "url": "https://www.orbe.ch"
- },
- {
-  "d": "2026-12-18",
-  "fin": "2026-12-18",
   "t": "Concert de Noël du Chœur mixte L'Avenir de Bavois",
   "v": "Bavois",
   "c": "musique",
@@ -4890,17 +4846,6 @@
   "url": ""
  },
  {
-  "d": "2026-12-18",
-  "fin": "2026-12-18",
-  "t": "Né pour lire",
-  "v": "Orbe",
-  "c": "culture",
-  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
-  "h": "De 10h15 à 11h15",
-  "lieu": "Bibliothèque d'Orbe, Rue de la Tournelle 2, 1350 Orbe",
-  "url": "https://biblio.orbe.ch/actualites2/1198-programme-culturel-du-second-semestre-2026"
- },
- {
   "d": "2026-12-19",
   "fin": "2026-12-19",
   "t": "Bal de Noël",
@@ -4908,41 +4853,8 @@
   "c": "fete",
   "o": "Jeunesse de Chavornay",
   "h": "",
-  "lieu": "Grande salle",
+  "lieu": "",
   "url": "https://www.fvjc.ch/agenda/#baldenol-1098"
- },
- {
-  "d": "2026-12-19",
-  "fin": "2026-12-19",
-  "t": "Calendrier de l'Avent des Urbigènes",
-  "v": "Orbe",
-  "c": "fete",
-  "o": "Association du marché de Noël",
-  "h": "de 10h à 13h",
-  "lieu": "Place du Marché, 1350 Orbe",
-  "url": "https://www.orbe.ch"
- },
- {
-  "d": "2026-12-19",
-  "fin": "2026-12-19",
-  "t": "Repair Café",
-  "v": "Orbe",
-  "c": "fete",
-  "o": "Commune d'Orbe",
-  "h": "De 9h à 12h",
-  "lieu": "Fondation Armée du Salut Suisse, rue Sainte-Claire 5, 1350 Orbe",
-  "url": ""
- },
- {
-  "d": "2026-12-20",
-  "fin": "2026-12-20",
-  "t": "Calendrier de l'Avent des Urbigènes",
-  "v": "Orbe",
-  "c": "fete",
-  "o": "Association du Marché de Noël d'Orbe",
-  "h": "de 10h à 15h",
-  "lieu": "Place du Marché , 1350 Orbe",
-  "url": "https://www.orbe.ch"
  },
  {
   "d": "2026-12-20",
@@ -4957,6 +4869,17 @@
  },
  {
   "d": "2026-12-21",
+  "fin": "2027-01-19",
+  "t": "Exposition et jeu",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Société en nom collectif TamariKon",
+  "h": "De 5h à 20h, selon les horaires d’ouverture du K-rioc.",
+  "lieu": "Le K-rioc, Grand-Rue 8, 1350 Orbe",
+  "url": "https://tamarikon.ch/k-rioc/"
+ },
+ {
+  "d": "2026-12-21",
   "fin": "2026-12-21",
   "t": "Fenêtre de l'Avent de l'école, chantée et fanfare",
   "v": "Valeyres-sous-Rances",
@@ -4965,17 +4888,6 @@
   "h": "18h30-20h (chantée 18h45, fanfare 19h)",
   "lieu": "Cour du collège",
   "url": "https://www.valeyres-sous-rances.ch/"
- },
- {
-  "d": "2026-12-22",
-  "fin": "2026-12-22",
-  "t": "Atelier dessin « Créativi’thé »",
-  "v": "Orbe",
-  "c": "culture",
-  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
-  "h": "De 18h à 19h30",
-  "lieu": "Bibliothèque d'Orbe, Rue de la Tournelle 2, 1350 Orbe",
-  "url": "https://biblio.orbe.ch/actualites2/1198-programme-culturel-du-second-semestre-2026"
  },
  {
   "d": "2026-12-22",
@@ -4998,17 +4910,6 @@
   "h": "19h",
   "lieu": "Hôtel de Ville",
   "url": "https://www.baulmes.ch/fr/1217/fenetres-de-l-avent-2026"
- },
- {
-  "d": "2026-12-23",
-  "fin": "2026-12-23",
-  "t": "Mercredi Forêt Enfants (4 à 8+ans)",
-  "v": "Orbe",
-  "c": "fete",
-  "o": "Association Point Nature",
-  "h": "De 9h00 à 17h00",
-  "lieu": "Forêt de Chassagne, près d'Orbe",
-  "url": "https://point-nature.ch/ateliers.html"
  },
  {
   "d": "2026-12-23",
@@ -5077,6 +4978,28 @@
   "url": ""
  },
  {
+  "d": "2026-12-30",
+  "fin": "2026-12-30",
+  "t": "Passage des tambours de la Jeunesse de Vaulion",
+  "v": "Premier",
+  "c": "fete",
+  "o": "Jeunesse de Vaulion",
+  "h": "",
+  "lieu": "Rues du village",
+  "url": "https://premier.ch/"
+ },
+ {
+  "d": "2026-12-31",
+  "fin": "2027-01-02",
+  "t": "Nouvel-An",
+  "v": "Vaulion",
+  "c": "fete",
+  "o": "Jeunesse de Vaulion",
+  "h": "21h · minuit",
+  "lieu": "Grande salle",
+  "url": "https://vaulion.ch/agenda"
+ },
+ {
   "d": "2026-12-31",
   "fin": "2026-12-31",
   "t": "Nouvel an",
@@ -5089,17 +5012,6 @@
  },
  {
   "d": "2026-12-31",
-  "fin": "2027-01-02",
-  "t": "Nouvel-An",
-  "v": "Vaulion",
-  "c": "fete",
-  "o": "",
-  "h": "",
-  "lieu": "Grande salle",
-  "url": "https://vaulion.ch/agenda"
- },
- {
-  "d": "2026-12-31",
   "fin": "2026-12-31",
   "t": "Repas du Nouvel An",
   "v": "Arnex-sur-Orbe",
@@ -5108,6 +5020,39 @@
   "h": "",
   "lieu": "Grande salle",
   "url": "https://www.arnex-sur-orbe.ch/agenda-des-manifestations-2026-fr774.html"
+ },
+ {
+  "d": "2027-01-01",
+  "fin": "2027-01-01",
+  "t": "Apéritif municipal du Nouvel An 🥂",
+  "v": "Orbe",
+  "c": "fete",
+  "o": "Commune d'Orbe",
+  "h": "De 11h à 12h",
+  "lieu": "Hôtel de Ville, Place du Marché 2, 1350 Orbe",
+  "url": ""
+ },
+ {
+  "d": "2027-01-01",
+  "fin": "2027-01-01",
+  "t": "Cortège des masqués et bal masqué",
+  "v": "Vaulion",
+  "c": "fete",
+  "o": "Jeunesse de Vaulion",
+  "h": "cortège 21h · bal 21h30 · inscription des masqués 18h-20h à l'Hôtel des Trois Cœurs",
+  "lieu": "Grande salle",
+  "url": "https://vaulion.ch/uploads/7ee511b3ac661fbb516c7ecdf8a6a7c1/documents/Flyer_Nouvel-An_26-27_1796632888.pdf"
+ },
+ {
+  "d": "2027-01-01",
+  "fin": "2027-01-01",
+  "t": "Cortège déguisé des enfants, puis collation",
+  "v": "Vaulion",
+  "c": "fete",
+  "o": "Jeunesse de Vaulion",
+  "h": "15h",
+  "lieu": "Départ bas du village",
+  "url": "https://vaulion.ch/uploads/7ee511b3ac661fbb516c7ecdf8a6a7c1/documents/Flyer_Nouvel-An_26-27_1796632888.pdf"
  },
  {
   "d": "2027-01-01",
@@ -5134,6 +5079,17 @@
  {
   "d": "2027-01-02",
   "fin": "2027-01-02",
+  "t": "Mise traditionnelle et bal des jeunesses",
+  "v": "Vaulion",
+  "c": "fete",
+  "o": "Jeunesse de Vaulion",
+  "h": "mise 19h · bal 23h",
+  "lieu": "Bal : grande salle",
+  "url": "https://vaulion.ch/uploads/7ee511b3ac661fbb516c7ecdf8a6a7c1/documents/Flyer_Nouvel-An_26-27_1796632888.pdf"
+ },
+ {
+  "d": "2027-01-02",
+  "fin": "2027-01-02",
   "t": "Soupe aux pois du FC Arnex",
   "v": "Arnex-sur-Orbe",
   "c": "fete",
@@ -5141,6 +5097,17 @@
   "h": "dès 11h30",
   "lieu": "",
   "url": "https://www.arnex-sur-orbe.ch/agenda-des-manifestations-2026-fr774.html"
+ },
+ {
+  "d": "2027-01-09",
+  "fin": "2027-01-09",
+  "t": "Atelier cyanotype à Orbe : créez deux objets avec la lumière",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Laurine Brame",
+  "h": "10h30 à 12h30, samedis 9 et 16 janvier 2027",
+  "lieu": "Espace atelier Les Petits Marchés, Grand-Rue 41, Orbe",
+  "url": "https://yourock-app.ch/activites/atelier-cyanotype-a-orbe-creez-deux-objets-avec-la-lumiere"
  },
  {
   "d": "2027-01-09",
@@ -5206,6 +5173,17 @@
   "o": "",
   "h": "",
   "lieu": "Caveau du concours de tambours",
+  "url": ""
+ },
+ {
+  "d": "2027-01-12",
+  "fin": "2027-01-12",
+  "t": "Assemblée de commune",
+  "v": "Orny",
+  "c": "officiel",
+  "o": "",
+  "h": "",
+  "lieu": "Salle du Marronnier",
   "url": ""
  },
  {
@@ -5286,6 +5264,17 @@
   "url": "https://www.fvjc.ch/agenda/#petitnouvel-an2027-1133"
  },
  {
+  "d": "2027-01-16",
+  "fin": "2027-01-17",
+  "t": "Spectacle « The Wall », Fabrice Martin",
+  "v": "Baulmes",
+  "c": "culture",
+  "o": "Compagnie des Rochettes",
+  "h": "",
+  "lieu": "Hôtel de Ville",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
+ },
+ {
   "d": "2027-01-19",
   "fin": "2027-01-26",
   "t": "Lieu d'accueil parents-enfants (0 à 5 ans)",
@@ -5295,6 +5284,17 @@
   "h": "9h à 11h",
   "lieu": "Rue Davall 5, 1350 Orbe",
   "url": "https://www.arc-echange.ch"
+ },
+ {
+  "d": "2027-01-20",
+  "fin": "2027-01-20",
+  "t": "Lis-moi une histoire",
+  "v": "Orbe",
+  "c": "fete",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 15h à 15h45",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
  },
  {
   "d": "2027-01-22",
@@ -5317,6 +5317,17 @@
   "h": "",
   "lieu": "",
   "url": "https://vaulion.ch/agenda"
+ },
+ {
+  "d": "2027-01-23",
+  "fin": "2027-01-24",
+  "t": "6e NG'S party : soirée Guggen :",
+  "v": "Baulmes",
+  "c": "musique",
+  "o": "Guggenmusik La Niouguen's",
+  "h": "Portes dès 18h",
+  "lieu": "Grande salle",
+  "url": "https://www.niouguens.ch"
  },
  {
   "d": "2027-01-23",
@@ -5352,6 +5363,28 @@
   "url": "https://repair.romainmotier.ch/repair-cafe-a-romainmotier/"
  },
  {
+  "d": "2027-01-24",
+  "fin": "2027-01-24",
+  "t": "Spectacle (titre pas encore annoncé)",
+  "v": "Baulmes",
+  "c": "culture",
+  "o": "Compagnie des Rochettes",
+  "h": "",
+  "lieu": "Hôtel de Ville",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
+ },
+ {
+  "d": "2027-01-26",
+  "fin": "2027-01-26",
+  "t": "Atelier de dessin : Créativi'thé",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 18h à 19h30",
+  "lieu": "Bibliothèque d'Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
+ },
+ {
   "d": "2027-01-27",
   "fin": "2027-01-27",
   "t": "Après-midi des aînés",
@@ -5374,6 +5407,39 @@
   "url": "https://www.mathod.ch/"
  },
  {
+  "d": "2027-01-29",
+  "fin": "2027-01-29",
+  "t": "Concert de l'école de musique",
+  "v": "Baulmes",
+  "c": "musique",
+  "o": "Alliance Baulmes-Champvent",
+  "h": "",
+  "lieu": "Salle des Fêtes",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
+ },
+ {
+  "d": "2027-01-29",
+  "fin": "2027-01-29",
+  "t": "Né pour lire",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 10h15 à 11h15",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
+ },
+ {
+  "d": "2027-01-31",
+  "fin": "2027-01-31",
+  "t": "Concert de l'école de musique",
+  "v": "Baulmes",
+  "c": "musique",
+  "o": "Alliance Baulmes-Champvent",
+  "h": "",
+  "lieu": "Salle des Fêtes",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
+ },
+ {
   "d": "2027-02-02",
   "fin": "2027-02-16",
   "t": "Lieu d'accueil parents-enfants (0 à 5 ans)",
@@ -5383,6 +5449,17 @@
   "h": "9h à 11h",
   "lieu": "Rue Davall 5, 1350 Orbe",
   "url": "https://www.arc-echange.ch"
+ },
+ {
+  "d": "2027-02-02",
+  "fin": "2027-02-02",
+  "t": "Échec et Mat !",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 17h30 à 20h (dès 16 ans)",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
  },
  {
   "d": "2027-02-04",
@@ -5418,6 +5495,17 @@
   "url": ""
  },
  {
+  "d": "2027-02-05",
+  "fin": "2027-02-05",
+  "t": "Spectacle « Venise sous la neige »",
+  "v": "Baulmes",
+  "c": "culture",
+  "o": "Compagnie des Rochettes",
+  "h": "",
+  "lieu": "Hôtel de Ville",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
+ },
+ {
   "d": "2027-02-10",
   "fin": "2027-02-10",
   "t": "Don du sang",
@@ -5427,6 +5515,17 @@
   "h": "17h-20h",
   "lieu": "",
   "url": "https://www.mathod.ch/"
+ },
+ {
+  "d": "2027-02-17",
+  "fin": "2027-02-17",
+  "t": "Lis-moi une histoire",
+  "v": "Orbe",
+  "c": "fete",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 15h à 15h45",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
  },
  {
   "d": "2027-02-17",
@@ -5449,6 +5548,17 @@
   "h": "",
   "lieu": "Grande salle",
   "url": ""
+ },
+ {
+  "d": "2027-02-20",
+  "fin": "2027-02-20",
+  "t": "« La fresque des nouveaux récits »",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 9h à 12h",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": "https://framaforms.org/la-fresque-des-nouveaux-recits-1797422714"
  },
  {
   "d": "2027-02-21",
@@ -5474,6 +5584,17 @@
  },
  {
   "d": "2027-02-23",
+  "fin": "2027-02-23",
+  "t": "Atelier de dessin : Créativi'thé",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 18h à 19h30",
+  "lieu": "Bibliothèque d'Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
+ },
+ {
+  "d": "2027-02-23",
   "fin": "2027-03-02",
   "t": "Lieu d'accueil parents-enfants (0 à 5 ans)",
   "v": "Orbe",
@@ -5482,6 +5603,17 @@
   "h": "9h à 11h",
   "lieu": "Rue Davall 5, 1350 Orbe",
   "url": "https://www.arc-echange.ch"
+ },
+ {
+  "d": "2027-02-26",
+  "fin": "2027-02-26",
+  "t": "Né pour lire",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 10h15 à 11h15",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
  },
  {
   "d": "2027-02-27",
@@ -5530,6 +5662,17 @@
  {
   "d": "2027-03-03",
   "fin": "2027-03-03",
+  "t": "Atelier de dessin : Créativi'thé",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 16h à 17h30",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
+ },
+ {
+  "d": "2027-03-03",
+  "fin": "2027-03-03",
   "t": "Mercredi Forêt Famille",
   "v": "Orbe",
   "c": "fete",
@@ -5537,6 +5680,17 @@
   "h": "De 9h00 à 17h00",
   "lieu": "Forêt de Chassagne, près d'Orbe",
   "url": "https://point-nature.ch/ateliers.html"
+ },
+ {
+  "d": "2027-03-05",
+  "fin": "2027-03-05",
+  "t": "Souper mexicain",
+  "v": "Suchy",
+  "c": "fete",
+  "o": "Jeunesse de Suchy",
+  "h": "",
+  "lieu": "1433 Suchy",
+  "url": "https://www.fvjc.ch/agenda/#soupermexicain-1194"
  },
  {
   "d": "2027-03-05",
@@ -5550,6 +5704,28 @@
   "url": "https://www.fvjc.ch/agenda/#tournoidevolley-1147"
  },
  {
+  "d": "2027-03-06",
+  "fin": "2027-03-06",
+  "t": "Événement du FC Baulmes",
+  "v": "Baulmes",
+  "c": "fete",
+  "o": "FC Baulmes",
+  "h": "",
+  "lieu": "Salle des Fêtes",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
+ },
+ {
+  "d": "2027-03-09",
+  "fin": "2027-03-09",
+  "t": "Atelier sur la mobilité : Et si on se déplaçait autrement ?",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 17h45 à 20h",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": "https://framaforms.org/et-si-on-se-deplacait-autrement-1797422262"
+ },
+ {
   "d": "2027-03-09",
   "fin": "2027-03-16",
   "t": "Lieu d'accueil parents-enfants (0 à 5 ans)",
@@ -5559,6 +5735,39 @@
   "h": "9h à 11h",
   "lieu": "Rue Davall 5, 1350 Orbe",
   "url": "https://www.arc-echange.ch"
+ },
+ {
+  "d": "2027-03-10",
+  "fin": "2027-03-10",
+  "t": "Échec et Mat !",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 14h à 16h30 (dès 7 ans)",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
+ },
+ {
+  "d": "2027-03-11",
+  "fin": "2027-03-11",
+  "t": "Permanence numérique",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 16h30 à 17h30",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
+ },
+ {
+  "d": "2027-03-11",
+  "fin": "2027-03-11",
+  "t": "Rencontre des entreprises et des commerçants de Chavornay",
+  "v": "Chavornay",
+  "c": "fete",
+  "o": "Commune",
+  "h": "",
+  "lieu": "Foyer de la Salle Polyvalente",
+  "url": ""
  },
  {
   "d": "2027-03-13",
@@ -5572,6 +5781,17 @@
   "url": "https://www.fvjc.ch/agenda/#soupersuisse-1174"
  },
  {
+  "d": "2027-03-14",
+  "fin": "2027-03-14",
+  "t": "Spectacle « Mission Edelweiss »",
+  "v": "Baulmes",
+  "c": "culture",
+  "o": "Compagnie des Rochettes",
+  "h": "",
+  "lieu": "Hôtel de Ville",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
+ },
+ {
   "d": "2027-03-15",
   "fin": "2027-03-15",
   "t": "Don du sang",
@@ -5581,6 +5801,28 @@
   "h": "17h-19h30",
   "lieu": "",
   "url": "https://www.mathod.ch/"
+ },
+ {
+  "d": "2027-03-16",
+  "fin": "2027-03-16",
+  "t": "Cercle de lecture",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 18h à 19h",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
+ },
+ {
+  "d": "2027-03-17",
+  "fin": "2027-03-17",
+  "t": "Lis-moi une histoire",
+  "v": "Orbe",
+  "c": "fete",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 15h à 15h45",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
  },
  {
   "d": "2027-03-17",
@@ -5605,6 +5847,17 @@
   "url": "https://www.pompaples.ch/agenda"
  },
  {
+  "d": "2027-03-19",
+  "fin": "2027-03-19",
+  "t": "Né pour lire",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 10h15 à 11h15",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
+ },
+ {
   "d": "2027-03-20",
   "fin": "2027-03-20",
   "t": "Concert annuel 2027 de la Société de musique Bavois-Chavornay",
@@ -5614,6 +5867,17 @@
   "h": "",
   "lieu": "Grande salle",
   "url": ""
+ },
+ {
+  "d": "2027-03-20",
+  "fin": "2027-03-20",
+  "t": "Fête de Pâques",
+  "v": "Baulmes",
+  "c": "fete",
+  "o": "Impact Baulmes",
+  "h": "",
+  "lieu": "Salle des Fêtes",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
  },
  {
   "d": "2027-03-22",
@@ -5693,6 +5957,28 @@
   "url": "https://www.carnaurba.ch"
  },
  {
+  "d": "2027-04-09",
+  "fin": "2027-04-10",
+  "t": "Spectacle « Le Dîner de con »",
+  "v": "Baulmes",
+  "c": "culture",
+  "o": "Compagnie des Rochettes",
+  "h": "",
+  "lieu": "Hôtel de Ville",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
+ },
+ {
+  "d": "2027-04-14",
+  "fin": "2027-04-14",
+  "t": "Lis-moi une histoire",
+  "v": "Orbe",
+  "c": "fete",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 15h à 15h45",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
+ },
+ {
   "d": "2027-04-14",
   "fin": "2027-04-14",
   "t": "Mercredi Forêt Famille",
@@ -5713,6 +5999,17 @@
   "h": "20h",
   "lieu": "Grande salle",
   "url": "https://www.arnex-sur-orbe.ch/agenda-des-manifestations-2026-fr774.html"
+ },
+ {
+  "d": "2027-04-17",
+  "fin": "2027-04-17",
+  "t": "Échec et Mat !",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 9h à 11h30 (Tous publics)",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
  },
  {
   "d": "2027-04-18",
@@ -5779,6 +6076,28 @@
   "h": "De 9h00 à 17h00",
   "lieu": "Forêt de Chassagne, près d'Orbe",
   "url": "https://point-nature.ch/ateliers.html"
+ },
+ {
+  "d": "2027-04-30",
+  "fin": "2027-04-30",
+  "t": "Né pour lire",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 10h15 à 11h15",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
+ },
+ {
+  "d": "2027-05-01",
+  "fin": "2027-05-01",
+  "t": "Jura Swiss Trail",
+  "v": "Baulmes",
+  "c": "sport",
+  "o": "Horizon Trail",
+  "h": "",
+  "lieu": "Salle des Fêtes",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
  },
  {
   "d": "2027-05-01",
@@ -5858,6 +6177,17 @@
   "url": "https://repair.romainmotier.ch/repair-cafe-a-romainmotier/"
  },
  {
+  "d": "2027-05-10",
+  "fin": "2027-05-10",
+  "t": "Permanence numérique",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 16h30 à 17h30",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
+ },
+ {
   "d": "2027-05-12",
   "fin": "2027-05-12",
   "t": "Don du sang",
@@ -5867,6 +6197,17 @@
   "h": "16h-20h",
   "lieu": "",
   "url": "https://www.mathod.ch/"
+ },
+ {
+  "d": "2027-05-12",
+  "fin": "2027-05-12",
+  "t": "Lis-moi une histoire",
+  "v": "Orbe",
+  "c": "fete",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 15h à 15h45",
+  "lieu": "Bibliothèque d'Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
  },
  {
   "d": "2027-05-12",
@@ -5891,6 +6232,17 @@
   "url": "https://www.arc-echange.ch"
  },
  {
+  "d": "2027-05-19",
+  "fin": "2027-05-19",
+  "t": "Journée Suisse de la lecture à voix haute",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "",
+  "lieu": "Parc Saint-Claude (En cas de pluie, à la Bibliothèque)",
+  "url": "https://framaforms.org/journee-suisse-de-la-lecture-a-voix-haute-1797410166"
+ },
+ {
   "d": "2027-05-26",
   "fin": "2027-05-26",
   "t": "Mercredi Forêt Enfants (4 à 8+ans)",
@@ -5900,6 +6252,50 @@
   "h": "De 9h00 à 17h00",
   "lieu": "Forêt de Chassagne, près d'Orbe",
   "url": "https://point-nature.ch/ateliers.html"
+ },
+ {
+  "d": "2027-05-28",
+  "fin": "2027-05-28",
+  "t": "Né pour lire",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 10h15 à 11h15",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
+ },
+ {
+  "d": "2027-05-28",
+  "fin": "2027-05-28",
+  "t": "Tour de jeunesse",
+  "v": "Arnex-sur-Orbe",
+  "c": "sport",
+  "o": "Jeunesse de Arnex-sur-Orbe",
+  "h": "",
+  "lieu": "1321 Arnex-sur-Orbe",
+  "url": "https://www.fvjc.ch/agenda/#tourdejeunesse-1253"
+ },
+ {
+  "d": "2027-05-29",
+  "fin": "2027-05-29",
+  "t": "Tour de jeunesse",
+  "v": "Arnex-sur-Orbe",
+  "c": "sport",
+  "o": "Jeunesse de Arnex-sur-Orbe",
+  "h": "",
+  "lieu": "1321 Arnex-sur-Orbe",
+  "url": "https://www.fvjc.ch/agenda/#tourdejeunesse-1256"
+ },
+ {
+  "d": "2027-05-30",
+  "fin": "2027-05-30",
+  "t": "Concert de l'école de musique",
+  "v": "Baulmes",
+  "c": "musique",
+  "o": "Alliance Baulmes-Champvent",
+  "h": "",
+  "lieu": "Hôtel de Ville",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
  },
  {
   "d": "2027-06-01",
@@ -5947,25 +6343,25 @@
  },
  {
   "d": "2027-06-11",
-  "fin": "2027-06-11",
-  "t": "Tour de jeunesse",
-  "v": "Arnex-sur-Orbe",
-  "c": "sport",
-  "o": "Jeunesse de Arnex-sur-Orbe",
+  "fin": "2027-06-12",
+  "t": "Abbaye",
+  "v": "Baulmes",
+  "c": "fete",
+  "o": "Société militaire de l'Abbaye",
   "h": "",
-  "lieu": "1321 Arnex-sur-Orbe",
-  "url": "https://www.fvjc.ch/agenda/#tourdejeunesse-1251"
+  "lieu": "Salle des Fêtes",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
  },
  {
-  "d": "2027-06-12",
-  "fin": "2027-06-12",
-  "t": "Tour de jeunesse",
-  "v": "Arnex-sur-Orbe",
-  "c": "sport",
-  "o": "Jeunesse de Arnex-sur-Orbe",
-  "h": "",
-  "lieu": "1321 Arnex-sur-Orbe",
-  "url": "https://www.fvjc.ch/agenda/#tourdejeunesse-1253"
+  "d": "2027-06-15",
+  "fin": "2027-06-15",
+  "t": "Cercle de lecture",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 18h à 19h",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
  },
  {
   "d": "2027-06-15",
@@ -5988,6 +6384,17 @@
   "h": "17h-20h",
   "lieu": "",
   "url": "https://www.mathod.ch/"
+ },
+ {
+  "d": "2027-06-16",
+  "fin": "2027-06-16",
+  "t": "Lis-moi une histoire",
+  "v": "Orbe",
+  "c": "fete",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 15h à 15h45",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
+  "url": ""
  },
  {
   "d": "2027-06-17",
@@ -6020,6 +6427,17 @@
   "o": "Commune",
   "h": "",
   "lieu": "Grande salle, 1er étage du Casino",
+  "url": ""
+ },
+ {
+  "d": "2027-06-25",
+  "fin": "2027-06-25",
+  "t": "Né pour lire",
+  "v": "Orbe",
+  "c": "culture",
+  "o": "Bibliothèque publique et scolaire de la région d’Orbe",
+  "h": "De 10h15 à 11h15",
+  "lieu": "Bibliothèque publique et scolaire de la région d’Orbe, Rue de la Tournelle 2, 1350 Orbe",
   "url": ""
  },
  {
@@ -6100,6 +6518,17 @@
   "url": "https://www.fvjc.ch/agenda/#balenpleinair-1175"
  },
  {
+  "d": "2027-08-21",
+  "fin": "2027-08-21",
+  "t": "Exposition de vieilles mécaniques",
+  "v": "Baulmes",
+  "c": "culture",
+  "o": "AVMB",
+  "h": "",
+  "lieu": "Salle des Fêtes",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
+ },
+ {
   "d": "2027-08-28",
   "fin": "2027-08-28",
   "t": "Concert",
@@ -6131,6 +6560,17 @@
   "h": "",
   "lieu": "Foyer de la salle polyvalente",
   "url": ""
+ },
+ {
+  "d": "2027-09-09",
+  "fin": "2027-09-12",
+  "t": "Festival Yelen",
+  "v": "Baulmes",
+  "c": "musique",
+  "o": "Farafina",
+  "h": "",
+  "lieu": "Pré Doux",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
  },
  {
   "d": "2027-09-11",
@@ -6188,6 +6628,17 @@
   "url": ""
  },
  {
+  "d": "2027-10-02",
+  "fin": "2027-10-02",
+  "t": "Fête de la Pomme",
+  "v": "Baulmes",
+  "c": "fete",
+  "o": "Alliance Baulmes-Champvent",
+  "h": "",
+  "lieu": "Salle des Fêtes",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
+ },
+ {
   "d": "2027-10-04",
   "fin": "2027-10-04",
   "t": "Conseil général",
@@ -6230,6 +6681,17 @@
   "h": "",
   "lieu": "Salle villageoise",
   "url": "https://www.pompaples.ch/agenda"
+ },
+ {
+  "d": "2027-11-05",
+  "fin": "2027-11-06",
+  "t": "Soirée raclette",
+  "v": "Baulmes",
+  "c": "fete",
+  "o": "Ski-club de Baulmes",
+  "h": "",
+  "lieu": "Caveau Perusset",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
  },
  {
   "d": "2027-11-07",
@@ -6285,6 +6747,17 @@
   "h": "",
   "lieu": "Salle communale",
   "url": ""
+ },
+ {
+  "d": "2027-12-28",
+  "fin": "2027-12-28",
+  "t": "Spectacle (titre pas encore annoncé)",
+  "v": "Baulmes",
+  "c": "culture",
+  "o": "Compagnie des Rochettes",
+  "h": "",
+  "lieu": "Hôtel de Ville",
+  "url": "https://www.baulmes.ch/fr/28/manifestations"
  },
  {
   "d": "2028-01-22",
