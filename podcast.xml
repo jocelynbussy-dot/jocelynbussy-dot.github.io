@@ -18,6 +18,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+      <title>Le week-end du 25 au 27 décembre</title>
+      <description>Le week-end du 25 au 27 décembre, raconté par Firmin et Margot. Tout le programme, les horaires et les liens : https://lebattoir.ch/ce-week-end/ . Voix artificielles ; une personne écoute l'émission en entier avant diffusion.</description>
+      <enclosure url="https://lebattoir.ch/radio-2026-12-24.mp3" length="6960873" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://lebattoir.ch/radio-2026-12-24.mp3</guid>
+      <pubDate>Thu, 24 Dec 2026 18:00:00 +0100</pubDate>
+      <itunes:duration>9:40</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Le week-end du 18 au 20 décembre</title>
       <description>Le week-end du 18 au 20 décembre, raconté par Firmin et Margot. Tout le programme, les horaires et les liens : https://lebattoir.ch/ce-week-end/ . Voix artificielles ; une personne écoute l'émission en entier avant diffusion.</description>
       <enclosure url="https://lebattoir.ch/radio-2026-12-17.mp3" length="6996295" type="audio/mpeg"/>
