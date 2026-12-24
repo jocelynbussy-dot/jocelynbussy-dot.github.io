@@ -7,17 +7,17 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<title>Ce week-end dans la plaine de l&#x27;Orbe, 18 au 20 décembre · Le Battoir</title>
-<meta name="description" content="Tout ce qui se passe du 18 au 20 décembre dans les 36 villages de la plaine de l&#x27;Orbe : fêtes, lotos, concerts, marchés. Mis à jour chaque jeudi.">
+<title>Ce week-end dans la plaine de l&#x27;Orbe, 25 au 27 décembre · Le Battoir</title>
+<meta name="description" content="Tout ce qui se passe du 25 au 27 décembre dans les 36 villages de la plaine de l&#x27;Orbe : fêtes, lotos, concerts, marchés. Mis à jour chaque jeudi.">
 <link rel="canonical" href="https://lebattoir.ch/ce-week-end/">
-<meta property="og:title" content="Ce week-end dans la plaine de l&#x27;Orbe, 18 au 20 décembre">
+<meta property="og:title" content="Ce week-end dans la plaine de l&#x27;Orbe, 25 au 27 décembre">
 <meta property="og:description" content="Fêtes, lotos, concerts, marchés : tout le week-end, village par village.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://lebattoir.ch/ce-week-end/">
-<meta property="og:image" content="https://lebattoir.ch/ce-week-end/apercu-2026-12-18-42e24e4a.jpg">
+<meta property="og:image" content="https://lebattoir.ch/ce-week-end/apercu-2026-12-25-c69609b6.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Le Battoir, ce week-end, 18 au 20 décembre">
+<meta property="og:image:alt" content="Le Battoir, ce week-end, 25 au 27 décembre">
 <meta property="og:locale" content="fr_CH">
 <meta property="og:site_name" content="Le Battoir">
 <meta name="twitter:card" content="summary_large_image">
@@ -39,7 +39,17 @@ body{font-family:var(--police);color:var(--noir);background:var(--fond);line-hei
 a{color:inherit}
 .wrap{max-width:760px;margin:0 auto;padding:0 18px}
 header{border-bottom:3px solid var(--noir)}
+.top{display:flex;align-items:center;gap:12px}
 .bar{display:flex;align-items:center;gap:12px;padding:14px 0;text-decoration:none}
+/* Menu de l'accueil (21.12.2026, demande de Jocelyn : faire explorer le site a qui arrive par la pub) */
+.menu{margin-left:auto;display:flex;gap:20px;font-size:15px;font-weight:600}
+.menu a{text-decoration:none;padding-bottom:2px;border-bottom:2px solid transparent}
+.menu a:hover{border-color:var(--noir)}
+.rac{display:none}
+@media(max-width:700px){.menu{display:none}
+  .rac{display:flex;position:sticky;top:0;z-index:6;background:var(--fond);border-bottom:2px solid var(--noir)}
+  .rac a{flex:1;text-align:center;text-decoration:none;font-family:var(--titre);font-weight:600;letter-spacing:.01em;font-size:14px;padding:10px 1px;border-right:1px solid var(--trait)}
+  .rac a:last-child{border-right:0}}
 .n{font-family:var(--titre);font-weight:700;font-size:24px;letter-spacing:.02em;line-height:1}
 .t{font-weight:600;font-size:11.5px;letter-spacing:.04em;color:var(--rouge)}
 .hero{background:var(--fond);padding:26px 0 22px;border-bottom:1px solid var(--trait)}
@@ -75,22 +85,24 @@ footer{border-top:3px solid var(--noir);padding:20px 0 34px;font-size:13.5px;col
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="bar" href="/?ref=ce-week-end">
+<header><div class="wrap top"><a class="bar" href="/?ref=ce-week-end">
 <svg width="40" height="40" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="166" fill="none" style="stroke:var(--rouge)" stroke-width="13"/><path d="M 142 168 L 200 116 L 258 168 L 258 187 L 200 135 L 142 187 Z" style="fill:var(--rouge)"/><text x="200" y="298" text-anchor="middle" font-family="Oswald,Arial Narrow,sans-serif" font-size="152" font-weight="700" style="fill:var(--rouge)">B</text></svg>
-<span><span class="n">LE BATTOIR</span><br><span class="t">Plaine de l'Orbe</span></span></a></div></header>
+<span><span class="n">LE BATTOIR</span><br><span class="t">Plaine de l'Orbe</span></span></a>
+<nav class="menu" aria-label="Menu"><a href="/?ref=cwe-agenda#agenda">Agenda</a><a href="/annoncer.html?ref=cwe-annoncer">Annoncer</a><a href="/?ref=cwe-villages#villages">Villages</a></nav></div></header>
+<nav class="rac" aria-label="Raccourcis"><a href="/?ref=cwe-agenda#agenda">Agenda</a><a href="/annoncer.html?ref=cwe-annoncer">Annoncer</a><a href="/?ref=cwe-villages#villages">Villages</a></nav>
 <div class="hero"><div class="wrap">
 <h1>Ce week-end</h1>
-<p class="per">18 au 20 décembre</p>
+<p class="per">25 au 27 décembre</p>
 <p class="sous">Dans les 36 villages de la plaine de l'Orbe. Mis à jour chaque jeudi.</p>
-<div class="radio"><button type="button" id="rb" aria-label="Écouter le week-end en 10 min">▶</button><span><b>Écouter le week-end en 10 min</b> <small>· voix artificielles</small></span><audio id="ra" preload="none" src="/radio-2026-12-17.mp3"></audio></div>
+<div class="radio"><button type="button" id="rb" aria-label="Écouter le week-end en 10 min">▶</button><span><b>Écouter le week-end en 10 min</b> <small>· voix artificielles</small></span><audio id="ra" preload="none" src="/radio-2026-12-24.mp3"></audio></div>
 </div></div>
 <main class="wrap">
-<section><h2>vendredi <span class="dn">18</span> décembre</h2><ul><li><span class="h">10h-16h</span><span class="ev"><b><span class="pic c-fete"><span aria-hidden="true">🎉</span> Fête &amp; bal</span> <a href="https://www.orbe.ch" rel="noopener">Calendrier de l&#x27;Avent des Urbigènes</a></b><span class="li">Place du Marché , 1350 Orbe</span><span class="org">Association du Marché de Noël</span></span></li><li><span class="h">10h15-11h15</span><span class="ev"><b><span class="pic c-culture"><span aria-hidden="true">🎭</span> Culture &amp; spectacles</span> <a href="https://biblio.orbe.ch/actualites2/1198-programme-culturel-du-second-semestre-2026" rel="noopener">Né pour lire</a></b><span class="li">Bibliothèque d&#x27;Orbe, Rue de la Tournelle 2, 1350 Orbe</span><span class="org">Bibliothèque publique et scolaire de la région d’Orbe</span></span></li><li><span class="h">20h</span><span class="ev"><b><span class="pic c-culture"><span aria-hidden="true">🎭</span> Culture &amp; spectacles</span> <a href="https://monbillet.ch/events/theatre-du-chene-26-27-brigitte-rosset-merci-pour-le-couteau-a-poisson" rel="noopener">Brigitte Rosset, « Merci ! pour le couteau à poisson… » (humour, dès 12 ans), jusqu&#x27;à samedi</a></b><span class="li">Théâtre du Chêne, rue de l&#x27;Hôtel de Ville 9, 1446 Baulmes</span><span class="org">Théâtre du Chêne</span></span></li><li><span class="h">20h</span><span class="ev"><b><span class="pic c-musique"><span aria-hidden="true">🎵</span> Musique</span> Concert de Noël du Chœur mixte L&#x27;Avenir de Bavois</b><span class="li">Église de Bavois</span><span class="org">Chœur mixte L&#x27;Avenir de Bavois</span></span></li><li><span class="h">&nbsp;</span><span class="ev"><b><span class="pic c-fete"><span aria-hidden="true">🎉</span> Fête &amp; bal</span> <a href="https://www.fvjc.ch/agenda/#balanne80-1108" rel="noopener">Bal année 80</a></b><span class="li">Grande salle, Chavornay</span><span class="org">Jeunesse de Chavornay</span></span></li></ul></section><section><h2>samedi <span class="dn">19</span> décembre</h2><ul><li><span class="h">9h-12h</span><span class="ev"><b><span class="pic c-fete"><span aria-hidden="true">🎉</span> Fête &amp; bal</span> Repair Café</b><span class="li">Fondation Armée du Salut Suisse, rue Sainte-Claire 5, 1350 Orbe</span><span class="org">Commune d&#x27;Orbe</span></span></li><li><span class="h">10h-13h</span><span class="ev"><b><span class="pic c-fete"><span aria-hidden="true">🎉</span> Fête &amp; bal</span> <a href="https://www.orbe.ch" rel="noopener">Calendrier de l&#x27;Avent des Urbigènes</a></b><span class="li">Place du Marché, 1350 Orbe</span><span class="org">Association du marché de Noël</span></span></li><li><span class="h">20h</span><span class="ev"><b><span class="pic c-culture"><span aria-hidden="true">🎭</span> Culture &amp; spectacles</span> <a href="https://monbillet.ch/events/theatre-du-chene-26-27-brigitte-rosset-merci-pour-le-couteau-a-poisson" rel="noopener">Brigitte Rosset, « Merci ! pour le couteau à poisson… » (humour, dès 12 ans), dernier jour</a></b><span class="li">Théâtre du Chêne, rue de l&#x27;Hôtel de Ville 9, 1446 Baulmes</span><span class="org">Théâtre du Chêne</span></span></li><li><span class="h">&nbsp;</span><span class="ev"><b><span class="pic c-fete"><span aria-hidden="true">🎉</span> Fête &amp; bal</span> <a href="https://www.fvjc.ch/agenda/#baldenol-1098" rel="noopener">Bal de Noël</a></b><span class="li">Grande salle, Chavornay</span><span class="org">Jeunesse de Chavornay</span></span></li></ul></section><section><h2>dimanche <span class="dn">20</span> décembre</h2><ul><li><span class="h">10h-15h</span><span class="ev"><b><span class="pic c-fete"><span aria-hidden="true">🎉</span> Fête &amp; bal</span> <a href="https://www.orbe.ch" rel="noopener">Calendrier de l&#x27;Avent des Urbigènes</a></b><span class="li">Place du Marché , 1350 Orbe</span><span class="org">Association du Marché de Noël d&#x27;Orbe</span></span></li><li><span class="h">10h-15h</span><span class="ev"><b><span class="pic c-marche"><span aria-hidden="true">🛒</span> Marché &amp; vente</span> Diurne de Noël des commerçants : commerces ouverts, Père Noël, concours, animation musicale</b><span class="li">Commerces d&#x27;Orbe</span><span class="org">ARTICOM</span></span></li></ul></section>
+<section><h2>vendredi <span class="dn">25</span> décembre</h2><ul><li><span class="h">19h</span><span class="ev"><b><span class="pic c-fete"><span aria-hidden="true">🎉</span> Fête &amp; bal</span> <a href="https://vaulion.ch/agenda" rel="noopener">Noël à l&#x27;église</a></b><span class="li">Église, Vaulion</span></span></li></ul></section><section><h2>samedi <span class="dn">26</span> décembre</h2><ul><li><span class="h">&nbsp;</span><span class="ev"><b><span class="pic c-fete"><span aria-hidden="true">🎉</span> Fête &amp; bal</span> <a href="https://www.fvjc.ch/agenda/#lebaldu26-1112" rel="noopener">LE BAL DU 26 !!!</a></b><span class="li">Valeyres-sous-Rances</span><span class="org">Jeunesse de Valeyres-sous-Rances</span></span></li></ul></section>
 <a class="tout" href="/?ref=ce-week-end">Tout l'agenda, village par village →</a>
 <div class="cta"><p>L'agenda dans votre boîte mail, chaque jeudi</p>
 <a href="/inscription.html?ref=ce-week-end">Recevoir l'agenda par mail</a>
 <span class="ou">ou <a href="https://whatsapp.com/channel/0029Vb8DjmlHbFVApHXmTK23" rel="noopener">suivre la chaîne WhatsApp</a></span></div>
-
+<p class="ia">Image d'aperçu : ambiance générée par IA (Google Gemini). Elle suggère un type de fête, elle ne montre pas une manifestation réelle.</p>
 </main>
 <footer><div class="wrap">Le Battoir, l'agenda de la plaine de l'Orbe · <a href="/comment-on-travaille.html">Comment on travaille</a> · <a href="/annoncer.html">Annoncer une manifestation</a></div></footer>
 <script>
