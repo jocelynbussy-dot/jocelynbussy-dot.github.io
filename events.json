@@ -4934,17 +4934,6 @@
   "url": ""
  },
  {
-  "d": "2026-12-24",
-  "fin": "2026-12-24",
-  "t": "Repas de Noël pour les personnes seules habitant la Commune",
-  "v": "Chavornay",
-  "c": "fete",
-  "o": "",
-  "h": "",
-  "lieu": "Salle Courtes-Raies",
-  "url": ""
- },
- {
   "d": "2026-12-25",
   "fin": "2026-12-25",
   "t": "Noël à l'église",
@@ -4967,17 +4956,6 @@
   "url": "https://www.fvjc.ch/agenda/#lebaldu26-1112"
  },
  {
-  "d": "2026-12-29",
-  "fin": "2026-12-29",
-  "t": "Loto",
-  "v": "Chavornay",
-  "c": "loto",
-  "o": "Giron des lotos",
-  "h": "",
-  "lieu": "Foyer de la Salle Polyvalente",
-  "url": ""
- },
- {
   "d": "2026-12-30",
   "fin": "2026-12-30",
   "t": "Passage des tambours de la Jeunesse de Vaulion",
@@ -4990,14 +4968,14 @@
  },
  {
   "d": "2026-12-31",
-  "fin": "2027-01-02",
-  "t": "Nouvel-An",
+  "fin": "2026-12-31",
+  "t": "Nouvel An : cortège dans le village à 21h, puis à minuit",
   "v": "Vaulion",
   "c": "fete",
   "o": "Jeunesse de Vaulion",
   "h": "21h · minuit",
-  "lieu": "Grande salle",
-  "url": "https://vaulion.ch/agenda"
+  "lieu": "Village ; bar dès minuit dans le hall de l'Hôtel des Trois Cœurs",
+  "url": "https://vaulion.ch/uploads/7ee511b3ac661fbb516c7ecdf8a6a7c1/documents/Flyer_Nouvel-An_26-27_1796632888.pdf"
  },
  {
   "d": "2026-12-31",
@@ -5072,7 +5050,7 @@
   "v": "Arnex-sur-Orbe",
   "c": "loto",
   "o": "Chœur mixte L'Avenir de Bavois",
-  "h": "17h (portes 15h)",
+  "h": "loto 17h · portes 15h",
   "lieu": "Grande salle d'Arnex-sur-Orbe",
   "url": ""
  },
